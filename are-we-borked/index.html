@@ -54,7 +54,7 @@ are we borked?
 Cryptography is an asymmetry of cost At its core, cryptography is an asymmetry of cost between defense and attack. We want to be able to cheaply set up a system that will be expensive to break6.">
   <meta itemprop="datePublished" content="2026-12-03T00:00:00+00:00">
   <meta itemprop="dateModified" content="2026-12-03T00:00:00+00:00">
-  <meta itemprop="wordCount" content="770">
+  <meta itemprop="wordCount" content="772">
   <meta itemprop="image" content="https://nmohnblatt.me/images/share.png">
   <meta itemprop="keywords" content="Security,AI">
 <meta name="referrer" content="no-referrer-when-downgrade" />
@@ -307,7 +307,7 @@ So far, we have been working under the assumption that our problems are <em>expo
 For every unit of work spent by the defense, the attack&rsquo;s workload doubles. Mathematically, we would write that the defense spends $n$ and the attack spends $2^n$.</p>
 <p>However, it could be the case that there is a sort of &ldquo;law of diminishing returns&rdquo; for the problems we use. That is, at some point, even if the defense adds a whole unit of work, the attacker&rsquo;s workload does not double.
 For example we could have that defense spends $n$ and the attack only spends $2^{\sqrt n}$.
-These asymmetric-but-not-exponential costs are also classified in computer science, for example we can talk about <em>sub-exponential</em> growth ($2^{n^\varepsilon}$ for any $\varepsilon &gt; 0$) or <em>quasi-polynomial</em> growth ($2^{\mathsf{poly}(\log n)}$).</p>
+These asymmetric-but-not-exponential costs are also classified in computer science, for example we can talk about <em>sub-exponential</em> growth (smaller than $2^{n^\varepsilon}$ for any $\varepsilon &gt; 0$) or <em>quasi-polynomial</em> growth ($2^{\mathsf{poly}(\log n)}$).</p>
 <h2 id="enter-ai">Enter AI</h2>
 <p>As mentioned above, we are making multiple assumptions:</p>
 <ol>
